@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Jabur AlSendi — photography portfolio." />
+  <meta name="theme-color" content="#f1efe9" />
+  <title>Jabur AlSendi — Photography</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">JABUR ALSENDI</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav" aria-label="Portfolio sections">
+      <a href="#creative">CREATIVE</a>
+      <a href="#corporate">CORPORATE</a>
+      <a href="#coverage">COVERAGE</a>
+      <a href="#portraits">PORTRAITS</a>
+      <a href="#food-product">FOOD &amp; PRODUCT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span>JABUR</span><span>ALSENDI</span></h1>
+      <div class="hero-meta" aria-hidden="true">
+        <span>Selected photography</span>
+        <span class="scroll-label">Scroll ↓</span>
+      </div>
+    </section>
+
+    <section class="work-section" id="creative" data-section="creative">
+      <div class="section-head">
+        <span class="index">01</span>
+        <h2>CREATIVE</h2>
+      </div>
+      <div class="gallery gallery-editorial" data-gallery="creative"></div>
+    </section>
+
+    <section class="work-section" id="corporate" data-section="corporate">
+      <div class="section-head">
+        <span class="index">02</span>
+        <h2>CORPORATE</h2>
+      </div>
+      <div class="gallery gallery-clean" data-gallery="corporate"></div>
+    </section>
+
+    <section class="work-section" id="coverage" data-section="coverage">
+      <div class="section-head">
+        <span class="index">03</span>
+        <h2>COVERAGE</h2>
+      </div>
+      <div class="gallery gallery-coverage" data-gallery="coverage"></div>
+    </section>
+
+    <section class="work-section" id="portraits" data-section="portraits">
+      <div class="section-head">
+        <span class="index">04</span>
+        <h2>PORTRAITS</h2>
+      </div>
+      <div class="gallery gallery-portraits" data-gallery="portraits"></div>
+    </section>
+
+    <section class="work-section" id="food-product" data-section="food-product">
+      <div class="section-head">
+        <span class="index">05</span>
+        <h2>FOOD &amp; PRODUCT</h2>
+        <span class="count">13</span>
+      </div>
+      <div class="gallery gallery-food" data-gallery="food-product"></div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <p class="footer-kicker">Contact</p>
+    <div class="footer-links">
+      <a href="https://instagram.com/jaburalsendi" target="_blank" rel="noreferrer">Instagram <span>@jaburalsendi</span></a>
+      <a href="mailto:j.alsendi.03@gmail.com">Email <span>j.alsendi.03@gmail.com</span></a>
+      <a href="#" class="phone-placeholder" aria-label="Phone number to be added">Phone <span>+973 33653980</span></a>
+    </div>
+    <div class="footer-bottom">
+      <span>JABUR ALSENDI</span>
+      <span>© <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" aria-label="Close image">Close</button>
+    <button class="lightbox-prev" aria-label="Previous image">←</button>
+    <figure><img alt="" /></figure>
+    <button class="lightbox-next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="assets/images.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
