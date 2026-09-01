@@ -156,26 +156,32 @@ button { color: inherit; font: inherit; }
   column-count: 3;
 }
 
-/* The portrait placeholders mirror the tidy rhythm of the final portrait gallery. */
-.portrait-placeholders {
+/* Portraits: ordered 3-column grid */
+.gallery.gallery-portraits {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(16px, 2vw, 30px);
+  gap: 8px;
+
+  /* Disable the normal gallery masonry */
+  column-count: initial;
+  column-gap: 8px;
+
   max-width: 1500px;
   margin: 0 auto;
 }
 
-.portrait-placeholder {
-  aspect-ratio: 3 / 4;
-  border: 1px solid var(--line);
-  background: linear-gradient(145deg, #e8e5dd, #d7d3c9);
-  display: flex;
-  align-items: flex-end;
-  padding: 14px;
-  color: var(--muted);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+.gallery.gallery-portraits figure {
+  display: block;
+  width: 100%;
+  margin: 0;
+  break-inside: auto;
+  -webkit-column-break-inside: auto;
+}
+
+.gallery.gallery-portraits img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .footer {
@@ -404,9 +410,9 @@ button { color: inherit; font: inherit; }
     border-radius: 1px;
   }
 
-  .portrait-placeholders {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px;
+  .gallery.gallery-portraits {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   .section-head {
