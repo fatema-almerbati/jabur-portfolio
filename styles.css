@@ -151,7 +151,6 @@ button { color: inherit; font: inherit; }
 }
 .gallery figure:hover img { transform: scale(1.012); }
 
-/* Portrait-heavy work can comfortably use three equal columns on wide screens. */
 .gallery-food {
   column-count: 3;
 }
