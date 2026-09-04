@@ -19,7 +19,6 @@ window.PORTFOLIO_IMAGES = {
     {"file": "assets/images/coverage/coverage-06.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
     {"file": "assets/images/coverage/coverage-07.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
     {"file": "assets/images/coverage/coverage-08.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
-    {"file": "assets/images/coverage/coverage-09.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
     {"file": "assets/images/coverage/coverage-13.webp", "w": 2048, "h": 1365, "orientation": "landscape"},
     {"file": "assets/images/coverage/coverage-12.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
     {"file": "assets/images/coverage/coverage-14.webp", "w": 2048, "h": 1152, "orientation": "landscape"},
