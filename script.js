@@ -164,16 +164,3 @@ nav.querySelectorAll('a').forEach(link => {
     toggle.textContent = 'Menu';
   });
 });
-
-/* ---------------------------------
-   Footer
----------------------------------- */
-
-document
-  .querySelector('.phone-placeholder')
-  .addEventListener('click', e => {
-    e.preventDefault();
-  });
-
-document.getElementById('year').textContent =
-  new Date().getFullYear();
